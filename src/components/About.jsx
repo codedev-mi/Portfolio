@@ -41,7 +41,7 @@ const About = () => {
                     
                     <div className="about-item space-y-8 text-xl text-gray-400 font-light leading-relaxed">
                         <p>
-                            I am <strong className="text-white font-medium">Shruti Bhangale</strong>, a Full Stack Developer and MCA student dedicated to building user-centric digital products. My approach combines technical rigor with a obsession for clean, scalable architecture.
+                            I am <strong className="text-white font-medium">Shruti Bhangale</strong>, a Full Stack Developer and MCA graduate dedicated to building user-centric digital products. My approach combines technical rigor with an obsession for clean, scalable architecture.
                         </p>
                         <p>
                             Currently evolving my craft through the <span className="text-white font-medium">MERN stack</span> and <span className="text-white font-medium">Generative AI</span>, I focus on turning complex problems into seamless digital experiences. Whether it's a high-performance e-commerce engine or an AI-driven assistant, my goal is always measurable impact.
@@ -66,10 +66,10 @@ const About = () => {
                         <GraduationCap className="text-accent mb-6" size={32} />
                         <h3 className="text-xl font-bold text-white mb-2">Academic Foundation</h3>
                         <p className="text-gray-500 text-sm leading-relaxed mb-6">
-                            Master of Computer Applications (MCA) at K. K. Wagh Institute. Bridging advanced theory with practical engineering.
+                            Master of Computer Applications (MCA) at K. K. Wagh Institute, Nashik (2024 – 2026) with an <span className="text-white">8.12 CGPA</span>. Bridging advanced theory with practical engineering.
                         </p>
                         <div className="flex items-center gap-2 text-[10px] font-bold tracking-widest text-accent uppercase">
-                            <Star size={12} /> Expected 2026
+                            <Star size={12} /> Completed · 8.12 CGPA
                         </div>
                     </div>
 

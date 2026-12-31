@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { Menu, X, ArrowRight } from 'lucide-react';
+import { Menu, X, ArrowRight, FileText } from 'lucide-react';
 import Logo from './Logo';
 
 const Navbar = () => {
@@ -20,6 +20,7 @@ const Navbar = () => {
         { name: 'Projects', href: '#projects' },
         { name: 'Experience', href: '#experience' },
         { name: 'Contact', href: '#contact' },
+        { name: 'Resume', href: '/Shruti_Bhangale_Resume.pdf', external: true },
     ];
 
     return (
@@ -39,8 +40,15 @@ const Navbar = () => {
                             <a
                                 key={link.name}
                                 href={link.href}
-                                className="text-sm font-medium text-gray-400 hover:text-white transition-colors"
+                                target={link.external ? '_blank' : undefined}
+                                rel={link.external ? 'noopener noreferrer' : undefined}
+                                className={`text-sm font-medium transition-colors inline-flex items-center gap-1.5 ${
+                                    link.external
+                                        ? 'text-accent hover:text-white'
+                                        : 'text-gray-400 hover:text-white'
+                                }`}
                             >
+                                {link.external && <FileText size={14} />}
                                 {link.name}
                             </a>
                         ))}
@@ -73,9 +81,16 @@ const Navbar = () => {
                             <a
                                 key={link.name}
                                 href={link.href}
-                                className="text-gray-400 hover:text-white font-medium"
+                                target={link.external ? '_blank' : undefined}
+                                rel={link.external ? 'noopener noreferrer' : undefined}
+                                className={`font-medium inline-flex items-center gap-2 ${
+                                    link.external
+                                        ? 'text-accent hover:text-white'
+                                        : 'text-gray-400 hover:text-white'
+                                }`}
                                 onClick={() => setIsOpen(false)}
                             >
+                                {link.external && <FileText size={15} />}
                                 {link.name}
                             </a>
                         ))}

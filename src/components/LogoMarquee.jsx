@@ -2,7 +2,7 @@ import React from 'react';
 
 const LogoMarquee = () => {
     const tools = [
-        "React", "Next.js", "Node.js", "Express", "MongoDB", "PostgreSQL", 
+        "React", "Next.js", "SEO", "Node.js", "Express", "MongoDB", "PostgreSQL", 
         "AWS", "Oracle Cloud", "Figma", "GSAP", "Tailwind CSS", "TypeScript",
         "Python", "FastAPI", "Firebase", "Redis", "Docker", "Git"
     ];
@@ -15,7 +15,7 @@ const LogoMarquee = () => {
             
             <div className="flex relative items-center">
                 {/* Forward Marquee */}
-                <div className="flex animate-marquee whitespace-nowrap gap-16 items-center">
+                <div className="flex w-max animate-marquee whitespace-nowrap gap-16 pr-16 items-center">
                     {tools.map((tool, i) => (
                         <span key={i} className="text-4xl md:text-5xl font-bold text-white/10 hover:text-white/40 transition-colors cursor-default tracking-tighter uppercase italic">
                             {tool}

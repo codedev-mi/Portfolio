@@ -39,19 +39,41 @@ const Certifications = () => {
                         Research & <br /> <span className="text-gray-500 italic">Publications</span>
                     </h2>
 
-                    <div className="credential-item group bg-[#0d0d0d] p-8 rounded-3xl border border-white/5 hover:border-purple-500/20 transition-all duration-500">
-                        <div className="flex items-center gap-2 mb-6">
-                            <span className="bg-purple-500/10 text-purple-400 text-[10px] font-bold tracking-widest uppercase px-3 py-1 rounded-md">ICEISF 2025</span>
+                    <div className="space-y-6">
+                        {/* Publication 1 */}
+                        <div className="credential-item group bg-[#0d0d0d] p-8 rounded-3xl border border-white/5 hover:border-accent/30 transition-all duration-500">
+                            <div className="flex items-center gap-2 mb-5">
+                                <span className="bg-accent/10 text-accent text-[10px] font-bold tracking-widest uppercase px-3 py-1 rounded-md">IJIRT Journal • 2026</span>
+                                <span className="text-[10px] uppercase tracking-widest text-green-400/70 font-bold">Published</span>
+                            </div>
+                            <h3 className="text-2xl font-bold text-white mb-3 group-hover:text-accent transition-colors leading-tight">
+                                AI-Based Phishing Detection
+                            </h3>
+                            <p className="text-gray-500 text-sm leading-relaxed mb-6">
+                                Research paper exploring machine learning and AI-based techniques for detecting phishing URLs and suspicious web threats.
+                            </p>
+                            {/* TODO: Replace with direct IJIRT publication URL */}
+                            <span className="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-widest text-white/35">
+                                Paper Link Coming Soon
+                            </span>
                         </div>
-                        <h3 className="text-2xl font-bold text-white mb-4 group-hover:text-purple-400 transition-colors leading-tight">
-                            Carbon Footprint of Cloud Computing
-                        </h3>
-                        <p className="text-gray-500 text-sm leading-relaxed mb-8">
-                            A comparative study on the environmental overhead of large-scale cloud infrastructure and sustainable optimization strategies.
-                        </p>
-                        <a href="#" className="inline-flex items-center gap-2 text-sm font-bold text-white/40 hover:text-white transition-colors">
-                            Read Publication <ExternalLink size={14} />
-                        </a>
+
+                        {/* Publication 2 */}
+                        <div className="credential-item group bg-[#0d0d0d] p-8 rounded-3xl border border-white/5 hover:border-purple-500/20 transition-all duration-500">
+                            <div className="flex items-center gap-2 mb-5">
+                                <span className="bg-purple-500/10 text-purple-400 text-[10px] font-bold tracking-widest uppercase px-3 py-1 rounded-md">ICEISF 2025</span>
+                            </div>
+                            <h3 className="text-2xl font-bold text-white mb-3 group-hover:text-purple-400 transition-colors leading-tight">
+                                Carbon Footprint of Cloud Computing
+                            </h3>
+                            <p className="text-gray-500 text-sm leading-relaxed mb-6">
+                                A comparative study on the environmental overhead of large-scale cloud infrastructure and sustainable optimization strategies.
+                            </p>
+                            {/* TODO: Replace with direct ICEISF publication URL */}
+                            <a href="#" className="inline-flex items-center gap-2 text-sm font-bold text-white/40 hover:text-white transition-colors">
+                                Read Publication <ExternalLink size={14} />
+                            </a>
+                        </div>
                     </div>
                 </div>
 

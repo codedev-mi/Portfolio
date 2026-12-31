@@ -10,16 +10,28 @@ const Experience = () => {
 
     const experiences = [
         {
-            company: "Cofa Studio",
-            role: "Frontend Web Developer Intern",
-            date: "Jan 2026 - Present",
+            company: "Independent / Freelance",
+            role: "Freelance Web Developer",
+            date: "Jul 2026 - Present",
             location: "Remote",
             description: [
-                "Developing pixel-perfect, responsive user interfaces using React.js and Tailwind CSS.",
-                "Engineering high-performance frontend components, streamlining UI/UX from Figma designs.",
-                "Optimizing application state management and API integration for seamless user flows."
+                "Developing responsive web interfaces and application features using HTML, CSS, JavaScript, React.js, and Next.js.",
+                "Building full-stack freelance projects combining frontend UI, Python/Flask REST APIs, and database integration.",
+                "Integrating AI APIs (OpenAI & Gemini) while optimizing performance, debugging, and user experience."
             ],
-            tech: ["React.js", "Tailwind CSS", "GSAP", "Redux", "Figma"]
+            tech: ["React.js", "Next.js", "Python", "Flask", "REST APIs", "AI APIs"]
+        },
+        {
+            company: "Cofa Studio",
+            role: "Full Stack Developer Intern",
+            date: "Jan 2026 - Jun 2026",
+            location: "Remote",
+            description: [
+                "Owned responsive websites and reusable React.js components using HTML, CSS, JavaScript, and Bootstrap.",
+                "Integrated backend functionality with PHP and MySQL, including user authentication, OTP verification, and REST APIs.",
+                "Added Google reCAPTCHA v3 and email services, and lifted Lighthouse performance from the mid-50s to 80+ via code splitting and lazy loading."
+            ],
+            tech: ["React.js", "PHP", "MySQL", "REST APIs", "Bootstrap", "GitHub Actions"]
         },
         {
             company: "Cognifyz",
